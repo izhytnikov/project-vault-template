@@ -1,9 +1,11 @@
 {
   "baseFontSize": 14,
-  "cssTheme": "Things",
+  "cssTheme": "",
   "accentColor": "#9221de",
   "theme": "system",
   "enabledCssSnippets": [
-    "tasks"
-  ]
+    "tasks",
+    "checkboxes"
+  ],
+  "showRibbon": true
 }

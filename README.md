@@ -143,9 +143,6 @@ The main tool for managing tasks.
 	- [w] win
 	- [u] up
 	- [d] down
-	- [D] draft pull request
-	- [P] open pull request
-	- [M] merged pull request
 
 👉 Use these freely to highlight tasks.
 #### Dates
