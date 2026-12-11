@@ -4,13 +4,16 @@
 }
 
 .task-list-item:not([data-task-status-type="DONE"]):not([data-task-status-type="CANCELLED"])>.tasks-list-text>.task-scheduled[data-task-scheduled^="past-"]>span {
-    background: #b91d8280;
+    background: color-mix(in oklch, var(--color-pink) 25%, transparent);
+    color: var(--color-pink);
 }
 
 .task-list-item:not([data-task-status-type="DONE"]):not([data-task-status-type="CANCELLED"])>.tasks-list-text>.task-scheduled[data-task-scheduled="today"] span {
-    background: #1db95480;
+    background: color-mix(in oklch, var(--color-green) 25%, transparent);
+    color: var(--color-green);
 }
 
 .task-list-item:not([data-task-status-type="DONE"]):not([data-task-status-type="CANCELLED"])>.tasks-list-text>.task-scheduled[data-task-scheduled^="future-"] span {
-    background: #7f7f7f80;
+    background: var(--background-modifier-hover);
+    color: var(--text-muted);
 }

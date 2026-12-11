@@ -8,7 +8,7 @@
     "hide_non_date_fields": "# Hide all the non-date fields, but not tags\nhide id\nhide depends on\nhide recurrence rule\nhide on completion\nhide priority",
     "hide_query_elements": "# Hide postpone, edit and backinks\nhide postpone button\nhide edit button\nhide backlinks",
     "hide_everything": "# Hide everything except description and any tags\npreset hide_date_fields\npreset hide_non_date_fields\npreset hide_query_elements",
-    "project_tasks": "path does not include Resources\nheading regex matches /^To-Do$/\ngroup by function task.file.hasProperty('project') ? '💡' + task.file.property('project') : '💡No project'\ngroup by function task.tags.includes('#tasks/general') ? '🎯General' : '🎯Specific'\ngroup by function '📂' + task.file.folder\ngroup by filename\nsort by filename\nsort by function task.lineNumber\nhide postpone button\nshow tree",
+    "project_tasks": "path does not include Resources\nheading regex matches /^To-Do$/\ngroup by function task.file.hasProperty('project') ? '💡' + task.file.property('project') : '💡No project'\ngroup by function task.tags.includes('#tasks/general') ? '🎯General' : '🎯Specific'\ngroup by function '📂' + task.file.folder\ngroup by filename\nsort by filename\nsort by function task.lineNumber\nhide postpone button\nshow tree\nhide toolbar",
     "daily_note": "scheduled on {{query.file.filename}}\npreset project_tasks",
     "dashboard": "not done\ngroup by function task.scheduled.moment !== null ? task.scheduled.format(\"YYYY-MM-DD dddd\") + \" (\" + task.scheduled.fromNow.name + \")\" : \"No scheduled date\"\npreset project_tasks"
   },
@@ -19,6 +19,9 @@
   "setCreatedDate": false,
   "setDoneDate": false,
   "setCancelledDate": false,
+  "postpone": {
+    "dateField": "due-scheduled-start"
+  },
   "autoSuggestInEditor": true,
   "autoSuggestMinMatch": 0,
   "autoSuggestMaxItems": 20,
@@ -28,6 +31,12 @@
   "filenameAsDateFolders": [],
   "recurrenceOnNextLine": true,
   "removeScheduledDateOnRecurrence": false,
+  "searchResults": {
+    "taskCountLocation": "bottom"
+  },
+  "quickSearch": {
+    "fuzzyMatching": true
+  },
   "statusSettings": {
     "coreStatuses": [
       {
@@ -216,13 +225,42 @@
       }
     ]
   },
-  "features": {
-    "INTERNAL_TESTING_ENABLED_BY_DEFAULT": true
+  "isShownInEditModal": {
+    "priority": true,
+    "recurrence": true,
+    "due": true,
+    "scheduled": true,
+    "start": true,
+    "before_this": true,
+    "after_this": true,
+    "status": true,
+    "created": true,
+    "done": true,
+    "cancelled": true
   },
-  "generalSettings": {},
-  "headingOpened": {
-    "Core Statuses": true,
-    "Custom Statuses": true
+  "editModalFieldOrder": [
+    [
+      "priority"
+    ],
+    [
+      "recurrence",
+      "due",
+      "scheduled",
+      "start"
+    ],
+    [
+      "before_this",
+      "after_this"
+    ],
+    [
+      "status",
+      "created",
+      "done",
+      "cancelled"
+    ]
+  ],
+  "dismissedNotices": {
+    "live-preview-callout-warning": false
   },
   "debugSettings": {
     "ignoreSortInstructions": false,

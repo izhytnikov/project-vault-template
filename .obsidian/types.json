@@ -47,6 +47,7 @@
     "excalidraw-embed-md": "checkbox",
     "project": "text",
     "excalidraw-export-internal-links": "checkbox",
-    "showTasksInSummary": "checkbox"
+    "showTasksInSummary": "checkbox",
+    "TQ_show_toolbar": "checkbox"
   }
 }
